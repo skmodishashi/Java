@@ -1,4 +1,5 @@
 // method 2 name dutch flag algorithm
+// 3 pointer method
 
 
 public class m2dutchflagalgorithm {
